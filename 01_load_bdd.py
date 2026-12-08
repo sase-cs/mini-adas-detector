@@ -3,7 +3,7 @@ import fiftyone.utils.huggingface as fouh
 import pandas as pd
 
 print("Loading dataset...")
-dataset = fouh.load_from_hub("dgural/bdd100k", max_samples=1000)
+dataset = fouh.load_from_hub("dgural/bdd100k", max_samples=3000)
 
 rows = []  # one entry per box
 for sample in dataset:
