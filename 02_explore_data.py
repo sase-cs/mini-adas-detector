@@ -1,6 +1,7 @@
 import os
-import pandas as pd
+
 import matplotlib.pyplot as plt
+import pandas as pd
 
 os.makedirs("docs/images", exist_ok=True)
 
@@ -47,7 +48,7 @@ plt.close()
 
 # Fourth plot - objects per image
 per_image = boxes.groupby("image").size()
-plt.hist(per_image, bins=30)
+plt.hist(per_image, bins=range(0, per_image.max() + 2, 2))
 plt.title("Objects per image")
 plt.xlabel("Number of objects in the image")
 plt.ylabel("Number of images")
