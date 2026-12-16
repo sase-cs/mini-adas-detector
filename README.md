@@ -120,5 +120,5 @@ Results are saved to `runs/`. The data, the weights (`.pt`) and the `.onnx` file
 
 ## Credits
 
-- **Data:** [BDD100K](https://bdd-data.berkeley.edu/) — F. Yu et al., "BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning", CVPR 2020. Used here for education and non-commercial purposes; no dataset images are included in this repository.
+- **Data:** [BDD100K](https://bdd-data.berkeley.edu/) — F. Yu et al., "BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning", CVPR 2020. Used here for education and non-commercial purposes. The dataset itself is not included in this repository; only two annotated frames are shown above to illustrate failure cases.
 - **Model:** YOLO11 by [Ultralytics](https://github.com/ultralytics/ultralytics) (AGPL-3.0).
