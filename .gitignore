@@ -5,3 +5,4 @@ runs/
 *.onnx
 cpp/build
 cpp/.vscode/
+cpp/letterbox.jpg

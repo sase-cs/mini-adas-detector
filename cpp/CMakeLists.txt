@@ -7,3 +7,6 @@ find_package(OpenCV REQUIRED)
 
 add_executable(smoke smoke.cpp)
 target_link_libraries(smoke ${OpenCV_LIBS})
+
+add_executable(detect detect.cpp)
+target_link_libraries(detect ${OpenCV_LIBS})
