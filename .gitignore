@@ -3,3 +3,4 @@ data/
 runs/
 *.pt
 *.onnx
+cpp/build
